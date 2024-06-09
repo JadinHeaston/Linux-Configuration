@@ -44,6 +44,7 @@ sudo apt upgrade -y; #Updating apt
 #### dconf Customization
 
 	sh ./microscripts/dconf.sh
+fi
 
 #### Firefox
 
