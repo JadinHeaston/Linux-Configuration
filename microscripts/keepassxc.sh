@@ -4,17 +4,17 @@
 
 ENV_PATH="./../.env"
 
-if [ -f ENV_PATH ]; then
-	while IFS= read -r line || [[ -n "$line" ]]; do
+if [ -f "${ENV_PATH}" ]; then
+	while IFS= read -r line || [[ -n "${line}" ]]; do
 		if [[ ! $line =~ ^\ *# && $line =~ .*= ]]; then
 			# Split the value into the two pairs, delimited by the equals sign (=).
-			key=$(echo "$line" | cut -d= -f1);
-			value=$(echo "$line" | cut -d= -f2-);
+			key=$(echo "${line}" | cut -d= -f1)
+			value=$(echo "${line}" | cut -d= -f2-)
 			# Trim leading/trailing whitespace and quotations from the value
-			value=$(echo "$value" | sed -e 's/^[[:space:]"'"'"']*//' -e 's/[[:space:]"'"'"']*$//');
-			export "$key=$value";
+			value=$(echo "${value}" | sed -e 's/^[[:space:]"]*//' -e 's/[[:space:]"]*$//')
+			export "${key}=${value}";
 		fi
-	done < ENV_PATH
+	done < "${ENV_PATH}"
 else
 	echo 'INSTALLATION CANCELLED.';
 	echo 'No .env file found. Get the example from: https://github.com/jadinheaston/Linux-Configuration/blob/main/.env.example';
