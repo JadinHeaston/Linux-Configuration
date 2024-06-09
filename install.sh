@@ -42,30 +42,30 @@ sudo apt upgrade -y; #Updating apt
 
 #### dconf Customization
 
-if [ "${DCONF_EDIT,}" == "true" ]; then
+if [ "${DCONF_EDIT}" == "true" ]; then
 	sh ./microscripts/dconf
 
 #### Firefox
 
-if [ "${INSTALL_FIREFOX,}" == "true" ]; then
+if [ "${INSTALL_FIREFOX}" == "true" ]; then
 	sh ./microscripts/firefox.sh
 fi
 
 #### KeePassXC
 
-if [ "${INSTALL_KEEPASSXC,}" == "true" ]; then
+if [ "${INSTALL_KEEPASSXC}" == "true" ]; then
 	sh ./microscripts/keepassxc.sh
 fi
 
 #### Thunderbird
 
-if [ "${INSTALL_THUNDERBIRD,}" == "true" ]; then
+if [ "${INSTALL_THUNDERBIRD}" == "true" ]; then
 	sh ./microscripts/thunderbird.sh
 fi
 
 #### VLC
 
-if [ "${INSTALL_VLC,}" == "true" ]; then
+if [ "${INSTALL_VLC}" == "true" ]; then
 	sh ./microscripts/vlc.sh
 fi
 
@@ -73,25 +73,25 @@ fi
 
 #### Discord
 
-if [ "${INSTALL_DISCORD,}" == "true" ]; then
+if [ "${INSTALL_DISCORD}" == "true" ]; then
 	sh ./microscripts/discord.sh
 fi
 
 #### Git
 
-if [ "${INSTALL_GIT,}" == "true" ]; then
+if [ "${INSTALL_GIT}" == "true" ]; then
 	sh ./microscripts/git.sh
 fi
 
 #### Rustdesk
 
-if [ "${INSTALL_RUSTDESK,}" == "true" ]; then
+if [ "${INSTALL_RUSTDESK}" == "true" ]; then
 	sh ./microscripts/rustdesk.sh
 fi
 
 #### VS Code
 
-if [ "${INSTALL_VSCODE,}" == "true" ]; then
+if [ "${INSTALL_VSCODE}" == "true" ]; then
 	sh ./microscripts/vscode.sh
 fi
 
@@ -99,25 +99,25 @@ fi
 
 #### Lutris
 
-if [ "${INSTALL_LUTRIS,}" == "true" ]; then
+if [ "${INSTALL_LUTRIS}" == "true" ]; then
 	sh ./microscripts/lutris.sh
 fi
 
 #### Steam
 
-if [ "${INSTALL_STEAM,}" == "true" ]; then
+if [ "${INSTALL_STEAM}" == "true" ]; then
 	sh ./microscripts/steam.sh
 fi
 
 #### Minecraft
 
-if [ "${INSTALL_MINECRAFT,}" == "true" ]; then
+if [ "${INSTALL_MINECRAFT}" == "true" ]; then
 	sh ./microscripts/minecraft.sh
 fi
 
 ### Power Management/Performance
 
-if [ "${INSTALL_TLP,}" == "true" ]; then
+if [ "${INSTALL_TLP}" == "true" ]; then
 	sh ./microscripts/tlp.sh
 fi
 
