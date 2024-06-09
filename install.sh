@@ -43,8 +43,7 @@ sudo apt upgrade -y; #Updating apt
 
 #### dconf Customization
 
-if [ "${DCONF_EDIT}" == "true" ]; then
-	sh ./microscripts/dconf
+	sh ./microscripts/dconf.sh
 
 #### Firefox
 
